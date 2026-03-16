@@ -1,0 +1,16 @@
+{
+    "version": 1,
+    "current_user": "user1",
+    "users": {
+        "user1": {
+            "current_level": 1,
+            "total_play_time": 0,
+            "last_played": "2026-03-08T22:23:21.812230"
+        },
+        "player2": {
+            "current_level": 3,
+            "total_play_time": 0,
+            "last_played": "2026-03-05T15:13:51.836629"
+        }
+    }
+}

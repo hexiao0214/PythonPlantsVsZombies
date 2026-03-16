@@ -1,0 +1,41 @@
+{
+    "version": 1,
+    "game": {
+        "fps": 60,
+        "screen_width": 800,
+        "screen_height": 600
+    },
+    "zombie": {
+        "walk_speed": 0.5,
+        "walk_interval": 70,
+        "start_x": 850,
+        "losthead_survival_time": 3000
+    },
+    "plant": {
+        "health": 5,
+        "wallnut_health": 30,
+        "produce_sun_interval": 7000,
+        "sun_live_time": 7000,
+        "sun_value": 25,
+        "cherrybomb": {
+            "explode_y_range": 1,
+            "explode_x_range": 3
+        },
+        "jalapeno": {
+            "explode_y_range": 0,
+            "explode_x_range": 5
+        },
+        "potatomine": {
+            "explode_x_range": 1
+        }
+    },
+    "bullet": {
+        "speed": 4,
+        "damage_normal": 1,
+        "explode_time": 500
+    },
+    "debug": {
+        "enabled": false,
+        "log_to_file": false
+    }
+}
